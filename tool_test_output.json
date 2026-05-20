@@ -1,0 +1,118 @@
+{
+    "summary": {
+        "num_errors": 0,
+        "num_failures": 0,
+        "num_skips": 0,
+        "num_tests": 1
+    },
+    "tests": [
+        {
+            "data": {
+                "inputs": {
+                    "entity_types": [
+                        "GPE",
+                        "LOC",
+                        "FAC"
+                    ],
+                    "input": {
+                        "id": "bc0f89cfaa4e4d4c",
+                        "src": "hda"
+                    },
+                    "nominatim|source": "public"
+                },
+                "job": {
+                    "command_line": "python '/Users/suderman/Workspaces/JHU/NLP/tools/galaxy_tools_geocode/geocode_entities.py' --input '/private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpypgsnf5d/files/8/c/e/dataset_8ce4f874-b446-4e69-9349-9edc280569f5.dat' --geojson '/private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpypgsnf5d/job_working_directory/000/2/outputs/dataset_19871646-b8d7-4f17-b470-90db5acc3253.dat' --tabular '/private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpypgsnf5d/job_working_directory/000/2/outputs/dataset_2a121b1a-8836-4b22-9755-2f20c998f4f9.dat' --entity-types 'GPE,LOC,FAC' --user-agent 'galaxy-nlp-geocoder'",
+                    "command_version": "",
+                    "copied_from_job_id": null,
+                    "create_time": "2026-03-23T18:39:29.215668",
+                    "dependencies": [],
+                    "exit_code": 0,
+                    "external_id": "78111",
+                    "galaxy_version": "25.1",
+                    "handler": null,
+                    "history_id": "bc0f89cfaa4e4d4c",
+                    "id": "eec61c166d78cb98",
+                    "inputs": {
+                        "input": {
+                            "id": "bc0f89cfaa4e4d4c",
+                            "src": "hda",
+                            "uuid": "8ce4f874-b446-4e69-9349-9edc280569f5"
+                        }
+                    },
+                    "job_messages": [],
+                    "job_metrics": [
+                        {
+                            "name": "galaxy_slots",
+                            "plugin": "core",
+                            "raw_value": "1.0000000",
+                            "title": "Cores Allocated",
+                            "value": "1"
+                        },
+                        {
+                            "name": "start_epoch",
+                            "plugin": "core",
+                            "raw_value": "1774291169.0000000",
+                            "title": "Job Start Time",
+                            "value": "2026-03-23 14:39:29"
+                        },
+                        {
+                            "name": "end_epoch",
+                            "plugin": "core",
+                            "raw_value": "1774291180.0000000",
+                            "title": "Job End Time",
+                            "value": "2026-03-23 14:39:40"
+                        },
+                        {
+                            "name": "runtime_seconds",
+                            "plugin": "core",
+                            "raw_value": "11.0000000",
+                            "title": "Job Runtime (Wall Clock)",
+                            "value": "11 seconds"
+                        }
+                    ],
+                    "job_runner_name": null,
+                    "job_stderr": "",
+                    "job_stdout": "",
+                    "model_class": "Job",
+                    "output_collections": {},
+                    "outputs": {
+                        "geojson_output": {
+                            "id": "eec61c166d78cb98",
+                            "src": "hda",
+                            "uuid": "19871646-b8d7-4f17-b470-90db5acc3253"
+                        },
+                        "tabular_output": {
+                            "id": "7b61ed023b17f18e",
+                            "src": "hda",
+                            "uuid": "2a121b1a-8836-4b22-9755-2f20c998f4f9"
+                        }
+                    },
+                    "params": {
+                        "__input_ext": "\"input\"",
+                        "chromInfo": "\"/Users/suderman/Workspaces/JHU/galaxy/tool-data/shared/ucsc/chrom/?.len\"",
+                        "dbkey": "\"?\"",
+                        "entity_types": "[\"GPE\", \"LOC\", \"FAC\"]",
+                        "nominatim": "{\"__current_case__\": 0, \"source\": \"public\"}"
+                    },
+                    "state": "ok",
+                    "stderr": "",
+                    "stdout": "Detected input format: spacy\nFound 6 location entity mention(s)\nGeocoding 6 unique entity name(s)...\n  [1/6] New York -> (40.7127, -74.0060)\n  [2/6] Paris -> (48.8535, 2.3484)\n  [3/6] the Eiffel Tower -> (48.8583, 2.2945)\n  [4/6] Tokyo -> (35.6769, 139.7639)\n  [5/6] Berlin -> (52.5174, 13.3951)\n  [6/6] the Brandenburg Gate -> (52.5163, 13.3777)\n\nSuccessfully geocoded 6 of 6 unique entities\nWrote GeoJSON to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpypgsnf5d/job_working_directory/000/2/outputs/dataset_19871646-b8d7-4f17-b470-90db5acc3253.dat\nWrote tabular summary to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpypgsnf5d/job_working_directory/000/2/outputs/dataset_2a121b1a-8836-4b22-9755-2f20c998f4f9.dat\n",
+                    "tool_id": "geocode_entities",
+                    "tool_stderr": "",
+                    "tool_stdout": "Detected input format: spacy\nFound 6 location entity mention(s)\nGeocoding 6 unique entity name(s)...\n  [1/6] New York -> (40.7127, -74.0060)\n  [2/6] Paris -> (48.8535, 2.3484)\n  [3/6] the Eiffel Tower -> (48.8583, 2.2945)\n  [4/6] Tokyo -> (35.6769, 139.7639)\n  [5/6] Berlin -> (52.5174, 13.3951)\n  [6/6] the Brandenburg Gate -> (52.5163, 13.3777)\n\nSuccessfully geocoded 6 of 6 unique entities\nWrote GeoJSON to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpypgsnf5d/job_working_directory/000/2/outputs/dataset_19871646-b8d7-4f17-b470-90db5acc3253.dat\nWrote tabular summary to /private/var/folders/3g/l8qm57w53zl2ndjlblpgd26h0000gp/T/tmpypgsnf5d/job_working_directory/000/2/outputs/dataset_2a121b1a-8836-4b22-9755-2f20c998f4f9.dat\n",
+                    "update_time": "2026-03-23T18:39:40.054667",
+                    "user_email": "planemo@galaxyproject.org",
+                    "user_id": "bc0f89cfaa4e4d4c"
+                },
+                "status": "success",
+                "test_index": 0,
+                "time_seconds": 19.361886978149414,
+                "tool_id": "geocode_entities",
+                "tool_version": "1.0.0+galaxy0"
+            },
+            "has_data": true,
+            "id": "geocode_entities-0"
+        }
+    ],
+    "version": "0.1"
+}
